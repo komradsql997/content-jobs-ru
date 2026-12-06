@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:31:16Z",
+  "updated_at": "2026-12-06T16:40:25Z",
   "items": {
     "telegram-textodromo-17477": {
       "job": {
@@ -30,7 +30,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "4098af2b212d9e888d07": {
       "job": {
@@ -47,8 +47,8 @@
         "location": "Удалённо из России",
         "salary": "",
         "category": "Руководство",
-        "seen_at": "2026-12-05T23:30:09Z",
-        "first_seen_at": "2026-12-05T23:30:09Z",
+        "seen_at": "2026-12-06T16:38:13Z",
+        "first_seen_at": "2026-12-06T16:38:13Z",
         "level": "lead",
         "work_format": "Удалённо",
         "city": "Удалённо",
@@ -58,7 +58,7 @@
         "id": "4098af2b212d9e888d07",
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "390fca35ab1ae9ebfa8e": {
       "job": {
@@ -86,7 +86,7 @@
         "id": "390fca35ab1ae9ebfa8e",
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "14b7dac5e825d3016b11": {
       "job": {
@@ -114,7 +114,7 @@
         "id": "14b7dac5e825d3016b11",
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "77c3c383bb3e4d2cfa28": {
       "job": {
@@ -142,7 +142,7 @@
         "id": "77c3c383bb3e4d2cfa28",
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "17ebeabbcf949aa76a3b": {
       "job": {
@@ -170,7 +170,7 @@
         "id": "17ebeabbcf949aa76a3b",
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "ea179495133b9a4863d2": {
       "job": {
@@ -198,7 +198,7 @@
         "id": "ea179495133b9a4863d2",
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "9e9922442d1e209c597e": {
       "job": {
@@ -226,7 +226,7 @@
         "id": "9e9922442d1e209c597e",
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "0a14081f70e4ab828e3b": {
       "job": {
@@ -243,8 +243,8 @@
         "location": "РФ",
         "salary": "",
         "category": "SMM",
-        "seen_at": "2026-12-05T23:30:09Z",
-        "first_seen_at": "2026-12-05T23:30:09Z",
+        "seen_at": "2026-12-06T16:38:13Z",
+        "first_seen_at": "2026-12-06T16:38:13Z",
         "level": "middle",
         "work_format": "Удалённо",
         "city": "РФ",
@@ -254,7 +254,7 @@
         "id": "0a14081f70e4ab828e3b",
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "8d8884529d46bab85727": {
       "job": {
@@ -325,7 +325,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-textodromo-17475": {
       "job": {
@@ -356,7 +356,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6818": {
       "job": {
@@ -387,7 +387,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-mirkreatorovjob-1697": {
       "job": {
@@ -418,7 +418,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-self_ma-5555": {
       "job": {
@@ -449,7 +449,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-copywriter_vacancies-4383": {
       "job": {
@@ -480,7 +480,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-forallmedia-4355": {
       "job": {
@@ -511,7 +511,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6813": {
       "job": {
@@ -542,7 +542,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-mirkreatorovjob-1694": {
       "job": {
@@ -573,7 +573,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6812": {
       "job": {
@@ -604,7 +604,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-dnative_job-11686": {
       "job": {
@@ -635,7 +635,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-dnative_job-11685": {
       "job": {
@@ -666,7 +666,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-vdhl_good-34047": {
       "job": {
@@ -697,7 +697,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-dnative_job-11684": {
       "job": {
@@ -728,7 +728,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-dnative_job-11683": {
       "job": {
@@ -763,7 +763,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-copywriter_vacancies-4380": {
       "job": {
@@ -794,7 +794,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-self_ma-5554": {
       "job": {
@@ -825,7 +825,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-perezvonyu-9392": {
       "job": {
@@ -856,7 +856,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-dnative_job-11680": {
       "job": {
@@ -891,7 +891,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-marketing_rabota_jobs-847": {
       "job": {
@@ -922,7 +922,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-digital_jobster-6663": {
       "job": {
@@ -953,7 +953,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-textodromo-17452": {
       "job": {
@@ -1014,7 +1014,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6806": {
       "job": {
@@ -1045,7 +1045,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6805": {
       "job": {
@@ -1076,7 +1076,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-perezvonyu-9386": {
       "job": {
@@ -1912,7 +1912,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-theblueprintcareer-12154": {
       "job": {
@@ -1943,7 +1943,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6821": {
       "job": {
@@ -1974,7 +1974,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-normrabota-9509": {
       "job": {
@@ -2013,7 +2013,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6820": {
       "job": {
@@ -2044,7 +2044,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-vacancysmm-17318": {
       "job": {
@@ -2075,7 +2075,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-theblueprintcareer-12161": {
       "job": {
@@ -2110,7 +2110,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6827": {
       "job": {
@@ -2141,7 +2141,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6825": {
       "job": {
@@ -2172,7 +2172,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-theblueprintcareer-12158": {
       "job": {
@@ -2203,7 +2203,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-dnative_job-11697": {
       "job": {
@@ -2238,7 +2238,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-theyseeku-40849": {
       "job": {
@@ -2269,7 +2269,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-theblueprintcareer-12157": {
       "job": {
@@ -2300,7 +2300,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-digital_jobster-6690": {
       "job": {
@@ -2335,7 +2335,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-zdemcv-6602": {
       "job": {
@@ -2366,7 +2366,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-marketing_jobs-11867": {
       "job": {
@@ -2397,7 +2397,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6828": {
       "job": {
@@ -2428,7 +2428,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-theblueprintcareer-12162": {
       "job": {
@@ -2459,7 +2459,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-textodromo-17491": {
       "job": {
@@ -2490,7 +2490,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6830": {
       "job": {
@@ -2521,7 +2521,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6833": {
       "job": {
@@ -2552,7 +2552,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-mirkreatorovjob-1703": {
       "job": {
@@ -2583,7 +2583,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-dnative_job-11698": {
       "job": {
@@ -2614,7 +2614,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6831": {
       "job": {
@@ -2645,7 +2645,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-glvrd_job-2462": {
       "job": {
@@ -2676,7 +2676,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-copywriter_vacancies-4389": {
       "job": {
@@ -2707,7 +2707,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-vdhl_good-34067": {
       "job": {
@@ -2738,7 +2738,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-dnative_job-11700": {
       "job": {
@@ -2769,7 +2769,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-mirkreatorovjob-1708": {
       "job": {
@@ -2800,7 +2800,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-mirkreatorovjob-1707": {
       "job": {
@@ -2831,7 +2831,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-textodromo-17525": {
       "job": {
@@ -2862,7 +2862,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-textodromo-17523": {
       "job": {
@@ -2893,7 +2893,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6843": {
       "job": {
@@ -2924,7 +2924,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-copywriter_vacancies-4391": {
       "job": {
@@ -2955,7 +2955,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6842": {
       "job": {
@@ -2986,7 +2986,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-freelansta-1182": {
       "job": {
@@ -3017,7 +3017,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-vacancysmm-17343": {
       "job": {
@@ -3048,7 +3048,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-marketing_jobs-11877": {
       "job": {
@@ -3079,7 +3079,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-vdhl_good-34082": {
       "job": {
@@ -3110,7 +3110,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-theblueprintcareer-12209": {
       "job": {
@@ -3141,7 +3141,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-textodromo-17532": {
       "job": {
@@ -3172,7 +3172,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6846": {
       "job": {
@@ -3203,7 +3203,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-marketing_jobs-11882": {
       "job": {
@@ -3234,7 +3234,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6851": {
       "job": {
@@ -3265,7 +3265,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6849": {
       "job": {
@@ -3296,7 +3296,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-copywriter_vacancies-4395": {
       "job": {
@@ -3327,7 +3327,7 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6854": {
       "job": {
@@ -3358,7 +3358,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6853": {
       "job": {
@@ -3389,7 +3389,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-work_editor-6852": {
       "job": {
@@ -3420,7 +3420,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-digital_jobster-6725": {
       "job": {
@@ -3455,7 +3455,7 @@
         "extraction_version": 3,
         "salary_estimate_source": ""
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
     },
     "telegram-textodromo-17541": {
       "job": {
@@ -3486,7 +3486,100 @@
         "extraction_version": 3,
         "salary_estimate_source": "market_guess_2026"
       },
-      "last_seen_at": "2026-12-05T23:31:16Z"
+      "last_seen_at": "2026-12-06T16:40:25Z"
+    },
+    "telegram-work_editor-6856": {
+      "job": {
+        "title": "Контент-менеджер по каталогу и мастер данным",
+        "company": "ООО ВЕРТЕКС ИНСТРУМЕНТ. Компания “Vertextools” — официальный производи",
+        "url": "https://t.me/work_editor/6856",
+        "sources": [
+          {
+            "name": "Telegram · @work_editor",
+            "url": "https://t.me/work_editor/6856"
+          }
+        ],
+        "description": "Контент-менеджер по каталогу и мастер данным\nЗ/п: от 80 000 ₽ за месяц, на руки, офис в Москве\nРаботодатель:\nООО ВЕРТЕКС ИНСТРУМЕНТ. Компания “Vertextools” — официальный производитель ручного инструмента и оснастки.\nКонтент‑менеджер по каталогу и мастер‑данным\n— это специалист, который отвечает за наполнение, структурирование и поддержание актуальности информации в каталоге товаров на сайте компании и за целостность мастер‑данных (единых «эталонных» записей о продуктах).\nОбязанности:\n– Создавать и редактировать карточки товаров. Заполнять обязательные и дополнительные атрибуты (название, артикул, характеристики, состав, габариты, вес, цвет, материал, УТП и т. д.) по внутренней системы. Следить за грамотностью и стилем бренда.\n– Структурировать каталог. Работать с категориями, фильтрами, тегами, деревом категорий, чтобы пользователю было удобно искать товары.\n– Контролировать качество контента. Следить за полнотой заполнения, отсутствием дублей и противоречий, соответствием фото и описания, читаемостью текстов, SEO‑параметрами. Обновлять информацию, убирать устаревшее. Оптимизировать контент под SEO: подбирать ключевые слова, прописывать метатеги.\n– Опыт работы с разными CMS, навыки редактуры, базовое понимание SEO и юзабилити, умение работать с аналитикой (Яндекс.Метрика, Google Analytics).\n– Планировать контент: составлять контент-план, календарь публикаций (События, новинки, мероприятия, акции, конкурсы, выставки).\n– Адаптировать контент под разные каналы. Подготавливать описания и атрибуты для сайта, мобильного приложения, прайс‑листов, учитывая требования.\n– Анализировать эффективность: смотреть статистику (посещаемость, вовлечённость) и на основе этого корректировать стратегию.\n– Взаимодействовать с другими специалистами: ставить задачи копирайтерам, дизайнерам, обсуждать правки с маркетологами или заказчиками.\n– Иногда — модерировать комментарии, работать с формами на сайте, решать мелкие технические задачи.\nПо мастер‑данным:\n– Вести единые эталонные записи. Это могут быть номенклатурные карточки, справочники брендов, единиц измерения, типов характеристик — всё, что должно быть единым источником правды для всех систем компании.\n– Нормализовать данные. Приводить наименования и атрибуты к единому формату, убирать опечатки, синонимы и дубли, стандартизирует единицы измерения и форматы значений.\n– Управлять изменениями. Обрабатывать запросы на добавление/изменение/удаление записей на сайте, проверять корректность, фиксировать историю изменений и ответственных.\n– Обеспечивать согласованность между системами. Следить, чтобы данные в 1С, PIM/MDM, на сайте совпадали, участвует в настройке выгрузок и интеграций, описывает маппинги полей.\nКлючевые навыки и инструменты\n– Работа с данными и Excel/Google Sheets. Сводные таблицы, ВПР/XLOOKUP, очистка и нормализация данных, регулярные выражения, базовые SQL‑запросы.\n– PIM‑ и MDM‑системы. Например, Akeneo, Pimcore, 1С:MDM и аналоги — для централизованного управления номенклатурой и атрибутами.\n– Понимание структуры данных. JSON, XML, CSV, API, маппинг полей, форматы выгрузки.\n– Редактура и тексты. Грамотность, умение писать лаконичные и понятные описания, работать с ТЗ для копирайтеров и фотографов.\n– Процессы и согласования\n.\nПостановка задач, контроль сроков, работа с чек‑листами, описание инструкций и регламентов.\nУсловия:\n– Оформление по ТК РФ;\n– График работы 5\\2 с 9:00 до 18:00; пт-17:00.\n– Удобное расположение офиса в пешей доступности от метро \"Улица Академика Янгеля\"(БЦ);\n– Соблюдены все условия для комфортной работы;\n– Оклад 80 000 руб\nОткликнуться:\nссылка\n#контентменеджер\n#от50до100к\n#офис\n#Москва\n⚠️\nВНИМАНИЕ\n⚠️\nПеред откликом ознакомьтесь с чек-листом по скаму:\n– Просят привязать iCloud/Госуслуги;\n– Зайти в их iCloud и скачать их корпоративное приложение;\n– Авторизоваться любым вашим аккаунтов в \"их\" сервисе;\n– Скачать APK файл приложения на Android;\n– Просят сказать код из смс;\n– Предлагают торговать нфт в приложении;\n– Убеждают вас пополнить счет торгового бота;\n– Убеждают пополнить счет фриланс биржи;\n– Под видом вакансии продают обучение;\n– Верифицировать ваш аккаунт платежом;\n– Предлагают привязать ваш криптокошелек к боту;\nЕсли что-то из списка совпало, сразу жалуйтесь на вакансию в комментариях. Скорее всего, вы попали на мошенников. Мы удалим вакансию и быстро выпустим анонс о новом нике мошенников, чтобы уберечь всех от обмана.\nПостоянно обновляем список мошенников ворующих apple id, проверьте своего работодателя по нему.\nМы \"за\" безопасный поиск работы\n💗\n〽️",
+        "location": "Москве",
+        "salary": "80 000 ₽",
+        "category": "Редактура",
+        "seen_at": "2026-12-06T14:23:46Z",
+        "first_seen_at": "2026-12-06T14:23:46Z",
+        "level": "middle",
+        "work_format": "Офис",
+        "city": "Москве",
+        "salary_estimate": "",
+        "salary_estimate_basis": 0,
+        "score": 100,
+        "id": "telegram-work_editor-6856",
+        "channel": "work_editor",
+        "source_kind": "telegram_public",
+        "extraction_version": 3,
+        "salary_estimate_source": ""
+      },
+      "last_seen_at": "2026-12-06T16:40:25Z"
+    },
+    "telegram-work_editor-6855": {
+      "job": {
+        "title": "Технический писатель (Росатом)",
+        "company": "АО \"НИИП\" - предприятие Госкорпорации \"Росатом\", центр радиационных ис",
+        "url": "https://t.me/work_editor/6855",
+        "sources": [
+          {
+            "name": "Telegram · @work_editor",
+            "url": "https://t.me/work_editor/6855"
+          }
+        ],
+        "description": "Технический писатель (Росатом)\nЗ/п: до 150 000 ₽ за месяц, гибрид (офис в г. о. Лыткарино, Московская область)\nРаботодатель:\nАО \"НИИП\" - предприятие Госкорпорации \"Росатом\", центр радиационных испытаний электронной компонентной базы и радиоэлектронной аппаратуры на стойкость к воздействию ионизирующих излучений.\nКакие задачи Вы будете решать:\n1. Разработка технических заданий (ТЗ), руководств по эксплуатации (РЭ), программ и методик испытаний (ПМИ), паспортов изделий (ПИ) и формуляров, эксплуатационных документов в соответствии с требованиями нормативно-технической документации (ГОСТы, ФЗ, СТП, СТО и т.п.)\n2. Подготовка графической информации для технических и эксплуатационных документов (скриншоты экранов, диаграммы, блок-схемы)\n3. Сопровождение НИОКР и ОКР, участие в подготовке отчетной документации, актуализация документов, участие в сдаче-приемке\n4. Сбор информации и взаимодействие с экспертами, интервьюирование специалистов, анализ исходных данных, тестирование продуктов\n5. Визуализация и ведение баз знаний, подготовка графиков, редактура и унификация документации\nЧто мы ожидаем от Вас:\n– наличие высшего технического образования;\n– знание офисного ПО на уровне уверенного пользователя, MS Visio, любая CAD-система, растровый графический редактор;\n– знание ЕСКД, ЕСПД, ФЗ-87\n– навык нормоконтроля конструкторской документации будет преимуществом\nЧто мы предлагаем:\n– Работа в Государственной Корпорации \"Росатом\",\n– Официальное трудоустройство (согласно ТК РФ, работа строго в соответствии с российским законодательством);\n– Заработная плата: оклад + премия + KPI (премирование за эффективность по итогам года);\n– Молодой коллектив и молодые руководители\n– Интересные задачи, повышение квалификации и возможности профессионального роста и развития;\n– Возможность поступить в аспирантуру на базе профильных ВУЗов;\n– Насыщенная корпоративная жизнь: конкурсы, праздники, поездки, подарки детям, спортивные мероприятия\n– Соцпакет: ДМС (включая стоматологию), фитнес, корпоративный транспорт\n– Карьерный рост и профессиональное развитие возможность обучения в корпоративной академии \"Росатома\" и за счет работодателя.\n– Корпоративная культура и ценности., корпоративные мероприятия\nОткликнуться:\nссылка\n#техническийписатель\n#писатель\n#от100до150к\n#гибрид\n⚠️\nВНИМАНИЕ\n⚠️\nПеред откликом ознакомьтесь с чек-листом по скаму:\n– Просят привязать iCloud/Госуслуги;\n– Зайти в их iCloud и скачать их корпоративное приложение;\n– Авторизоваться любым вашим аккаунтов в \"их\" сервисе;\n– Скачать APK файл приложения на Android;\n– Просят сказать код из смс;\n– Предлагают торговать нфт в приложении;\n– Убеждают вас пополнить счет торгового бота;\n– Убеждают пополнить счет фриланс биржи;\n– Под видом вакансии продают обучение;\n– Верифицировать ваш аккаунт платежом;\n– Предлагают привязать ваш криптокошелек к боту;\nЕсли что-то из списка совпало, сразу жалуйтесь на вакансию в комментариях. Скорее всего, вы попали на мошенников. Мы удалим вакансию и быстро выпустим анонс о новом нике мошенников, чтобы уберечь всех от обмана.\nПостоянно обновляем список мошенников ворующих apple id, проверьте своего работодателя по нему.\nМы \"за\" безопасный поиск работы\n💗\n〽️",
+        "location": "Россия",
+        "salary": "150 000 ₽",
+        "category": "Технические тексты",
+        "seen_at": "2026-12-06T11:21:48Z",
+        "first_seen_at": "2026-12-06T11:21:48Z",
+        "level": "middle",
+        "work_format": "Гибрид",
+        "city": "Россия",
+        "salary_estimate": "",
+        "salary_estimate_basis": 0,
+        "score": 100,
+        "id": "telegram-work_editor-6855",
+        "channel": "work_editor",
+        "source_kind": "telegram_public",
+        "extraction_version": 3,
+        "salary_estimate_source": ""
+      },
+      "last_seen_at": "2026-12-06T16:40:25Z"
+    },
+    "telegram-perezvonyu-9448": {
+      "job": {
+        "title": "SMM-менеджер в ООО \"ЕГЭБУРГ\"",
+        "company": "Работодатель не указан",
+        "url": "https://t.me/perezvonyu/9448",
+        "sources": [
+          {
+            "name": "Telegram · @perezvonyu",
+            "url": "https://t.me/perezvonyu/9448"
+          }
+        ],
+        "description": "SMM-менеджер в ООО \"ЕГЭБУРГ\"\nЧто предстоит делать:\n— Разрабатывать и согласовывать контент‑стратегию для соцсетей с учётом специфики образовательной ниши и целевой аудитории Вести соцсети (ВК, Telegram, Max, Дзен, Instagram): публиковать, адаптировать контент под алгоритмы и аудиторию каждой площадки. Писать тексты под разные цели (информационные, вовлекающие, продающие) и форматы (посты, клипы, статьи). Адаптировать тренды и вирусные механики под образовательную нишу без потери экспертности. Ставить ТЗ дизайнерам и видеографам (сценарии, раскадровки, хронометраж, смыслы, требования к визуалу), контролировать исполнение и правки. Организовывать и освещать мероприятия центра: снимать и упаковывать контент (интервью с учениками и преподавателями, репортажи, пост‑релизы) под разные каналы. Анализировать статистику, фиксировать точки роста и предлагать корректировки плана.\nКого мы ищем:\n— Опыт работы в SMM от 1 года Профильное образование (журналистика, медиа, маркетинг, PR) или сильное портфолио преимущество. Навыки аналитики: сбор статистики, интерпретация метрик, выводы и рекомендации по эффективности.\n— Квалификация: SMM-менеджер\n— Образование: Высшее образование — специалитет, магистратура\n— Опыт работы: 1 год\nУсловия сотрудничества:\n— Екатеринбург\n— от 50 000\n— Оплата: от 50000\n— График: Полный рабочий день\n— Источник: Работа России .\nКак откликнуться:\nОткрыть вакансию и откликнуться\nЛучшие вакансии от работодателей мечты на\npromopoisk.com\n👉",
+        "location": "Екатеринбург",
+        "salary": "",
+        "category": "SMM",
+        "seen_at": "2026-12-06T10:00:33Z",
+        "first_seen_at": "2026-12-06T10:00:33Z",
+        "level": "middle",
+        "work_format": "",
+        "city": "Екатеринбург",
+        "salary_estimate": "65–120 тыс. ₽/мес",
+        "salary_estimate_basis": 0,
+        "score": 75,
+        "id": "telegram-perezvonyu-9448",
+        "channel": "perezvonyu",
+        "source_kind": "telegram_public",
+        "extraction_version": 3,
+        "salary_estimate_source": "market_guess_2026"
+      },
+      "last_seen_at": "2026-12-06T16:40:25Z"
     }
   }
 }
